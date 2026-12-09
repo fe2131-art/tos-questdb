@@ -1,0 +1,76 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official QuestDB image (questdb/questdb on
+    # Docker Hub), version-pinned to the 10.2.0
+    # release tag, not latest.
+    image: questdb/questdb:10.2.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /var/lib/questdb is the image's data directory
+      # (its WorkingDir; the entrypoint starts the
+      # server with -d /var/lib/questdb). Tables and
+      # the conf/server.conf configuration live here,
+      # so mounting the TOS data folder keeps them
+      # across restarts and upgrades. An empty data
+      # folder is safe: QuestDB creates its conf and
+      # db directories on first start (verified live).
+      # The entrypoint chowns the data directory to
+      # the image's questdb user (uid 10001) and drops
+      # privileges with gosu, so no user: override is
+      # needed or wanted here.
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/questdb
+    # Web console / REST API port only (9000 inside
+    # the container): the web console, the /exec SQL
+    # endpoint and HTTP ingestion are all served from
+    # this one port. The PostgreSQL wire protocol
+    # port (8812) and the InfluxDB line protocol TCP
+    # port (9009) are deliberately not published and
+    # both interfaces are disabled below, so the
+    # upstream default PG credential is not reachable
+    # at all — disclosed in the .lang.
+    ports:
+      - "18156:9000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Disable the two non-HTTP interfaces (upstream
+      # server.conf keys pg.enabled / line.tcp.enabled
+      # set through the documented QDB_ environment
+      # mapping). Only the web console / REST API on
+      # port 9000 remains. Verified live: neither 8812
+      # nor 9009 listens with these set.
+      - QDB_PG_ENABLED=false
+      - QDB_LINE_TCP_ENABLED=false
+    # No credential is packaged and no login is
+    # configured: QuestDB ships with HTTP basic
+    # authentication off unless http.user /
+    # http.password are set in conf/server.conf, so
+    # anyone who can reach the port can query, insert
+    # and delete data over plain HTTP — trusted LAN
+    # only, never expose it to the internet (see the
+    # .lang, disclosed in all 26 languages). Users can
+    # enable authentication by setting http.user and
+    # http.password in conf/server.conf inside the
+    # TOS data folder and restarting.
+    healthcheck:
+      # The image ships NO healthcheck of its own, so
+      # the compose adds one: /ping answers 204 once
+      # the HTTP server is up (there is no login). The
+      # fedora-minimal image ships curl (verified
+      # live). Proxy variables are unset first so the
+      # probe always goes directly to loopback even if
+      # the host environment defines a proxy. Verified
+      # live: exit 0 against the running server,
+      # exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fs --max-time 5 http://127.0.0.1:9000/ping || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18156
+    protocol: http

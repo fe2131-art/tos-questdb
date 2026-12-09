@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the QuestDB TOS 7 Docker application.
+# File name MUST be: questdb.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB 是 TerraMaster NAS 上的时序数据库，在单个容器中提供 Web 控制台和 REST API，用于 SQL 查询和数据导入。基于官方 QuestDB 容器镜像打包（Apache-2.0）；数据表和配置保存在 TOS 数据文件夹中。仅发布 Web 控制台端口：PostgreSQL 线协议和 InfluxDB 行协议 TCP 接口已禁用。默认没有登录且连接为明文 HTTP，任何能访问该端口的人都可以查询、插入和删除数据；您可以在数据文件夹的 conf/server.conf 中设置 http.user 和 http.password 并重启，以启用 HTTP 基本认证。请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 149 MB。"
+
+[zh-hk]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB 是 TerraMaster NAS 上的時序資料庫，在單個容器中提供 Web 控制台和 REST API，用於 SQL 查詢和資料匯入。基於官方 QuestDB 容器映像打包（Apache-2.0）；資料表和設定保存在 TOS 資料資料夾中。僅發布 Web 控制台連接埠：PostgreSQL 線協定和 InfluxDB 行協定 TCP 介面已停用。預設沒有登入且連線為明文 HTTP，任何能存取該連接埠的人都可以查詢、插入和刪除資料；您可以在資料資料夾的 conf/server.conf 中設定 http.user 和 http.password 並重新啟動，以啟用 HTTP 基本認證。請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 149 MB。"
+
+[en-us]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB is a time-series database for your TerraMaster NAS, with a web console and REST API for SQL queries and data ingestion in a single container. Packaged from the official QuestDB container image (Apache-2.0); tables and configuration are stored in the TOS data folder. Only the web console port is published: the PostgreSQL wire protocol and InfluxDB line protocol TCP interfaces are disabled. There is no login by default and the connection is plain HTTP, so anyone who can reach the port can query, insert and delete data; you can enable HTTP basic authentication by setting http.user and http.password in conf/server.conf in the data folder and restarting. Trusted LAN only, never expose it to the internet. The first download is about 149 MB."
+
+[ko-kr]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB는 TerraMaster NAS용 시계열 데이터베이스로, 단일 컨테이너에서 SQL 쿼리와 데이터 수집을 위한 웹 콘솔과 REST API를 제공합니다. 공식 QuestDB 컨테이너 이미지(Apache-2.0)로 패키징되었으며, 테이블과 설정은 TOS 데이터 폴더에 저장됩니다. 웹 콘솔 포트만 공개되며 PostgreSQL 와이어 프로토콜과 InfluxDB 라인 프로토콜 TCP 인터페이스는 비활성화되어 있습니다. 기본적으로 로그인이 없고 연결은 평문 HTTP이므로 포트에 접근할 수 있는 누구나 데이터를 조회·삽입·삭제할 수 있습니다. 데이터 폴더의 conf/server.conf에 http.user와 http.password를 설정하고 재시작하면 HTTP 기본 인증을 활성화할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 149 MB입니다."
+
+[ja-jp]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB は TerraMaster NAS 上で動作する時系列データベースで、単一コンテナで SQL クエリとデータ取り込みのための Web コンソールと REST API を提供します。公式 QuestDB コンテナイメージ（Apache-2.0）でパッケージングされ、テーブルと設定は TOS データフォルダに保存されます。公開されるのは Web コンソールのポートのみで、PostgreSQL ワイヤプロトコルと InfluxDB ラインプロトコルの TCP インターフェースは無効化されています。デフォルトではログインはなく接続は平文 HTTP のため、ポートに到達できる人は誰でもデータの照会・挿入・削除ができます。データフォルダ内の conf/server.conf に http.user と http.password を設定して再起動すると、HTTP 基本認証を有効化できます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 149 MB です。"
+
+[de-de]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB ist eine Zeitreihendatenbank für Ihr TerraMaster NAS, mit Webkonsole und REST-API für SQL-Abfragen und Dateneinspeisung in einem einzigen Container. Gepackt aus dem offiziellen QuestDB-Container-Image (Apache-2.0); Tabellen und Konfiguration werden im TOS-Datenordner gespeichert. Nur der Port der Webkonsole wird veröffentlicht: Die TCP-Schnittstellen für das PostgreSQL-Wire-Protokoll und das InfluxDB-Line-Protokoll sind deaktiviert. Standardmäßig gibt es keine Anmeldung und die Verbindung ist unverschlüsseltes HTTP, sodass jeder, der den Port erreichen kann, Daten abfragen, einfügen und löschen kann; Sie können die HTTP-Basic-Authentifizierung aktivieren, indem Sie http.user und http.password in conf/server.conf im Datenordner setzen und neu starten. Nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Der erste Download beträgt etwa 149 MB."
+
+[fr-fr]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB est une base de données de séries temporelles pour votre NAS TerraMaster, avec une console web et une API REST pour les requêtes SQL et l'ingestion de données dans un seul conteneur. Packagé à partir de l'image de conteneur officielle QuestDB (Apache-2.0) ; les tables et la configuration sont stockées dans le dossier de données TOS. Seul le port de la console web est publié : les interfaces TCP du protocole PostgreSQL et du protocole de ligne InfluxDB sont désactivées. Il n'y a aucune connexion par défaut et la liaison est en HTTP en clair, donc quiconque peut atteindre le port peut interroger, insérer et supprimer des données ; vous pouvez activer l'authentification HTTP de base en définissant http.user et http.password dans conf/server.conf du dossier de données, puis en redémarrant. Réseau local de confiance uniquement, ne l'exposez jamais à Internet. Le premier téléchargement est d'environ 149 Mo."
+
+[it-it]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB è un database di serie temporali per il tuo NAS TerraMaster, con console web e API REST per query SQL e acquisizione dati in un singolo container. Pacchettizzato dall'immagine container ufficiale di QuestDB (Apache-2.0); tabelle e configurazione sono salvate nella cartella dati TOS. Viene pubblicata solo la porta della console web: le interfacce TCP del protocollo PostgreSQL e del protocollo di linea InfluxDB sono disabilitate. Per impostazione predefinita non c'è accesso e la connessione è HTTP in chiaro, quindi chiunque possa raggiungere la porta può interrogare, inserire ed eliminare dati; puoi abilitare l'autenticazione HTTP di base impostando http.user e http.password in conf/server.conf nella cartella dati e riavviando. Solo LAN fidata, non esporlo mai a Internet. Il primo download è di circa 149 MB."
+
+[es-es]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB es una base de datos de series temporales para tu NAS TerraMaster, con consola web y API REST para consultas SQL e ingesta de datos en un solo contenedor. Empaquetado desde la imagen de contenedor oficial de QuestDB (Apache-2.0); las tablas y la configuración se guardan en la carpeta de datos de TOS. Solo se publica el puerto de la consola web: las interfaces TCP del protocolo PostgreSQL y del protocolo de línea de InfluxDB están desactivadas. Por defecto no hay inicio de sesión y la conexión es HTTP sin cifrar, por lo que cualquiera que pueda llegar al puerto puede consultar, insertar y borrar datos; puedes activar la autenticación HTTP básica estableciendo http.user y http.password en conf/server.conf de la carpeta de datos y reiniciando. Solo en una LAN de confianza, nunca lo expongas a Internet. La primera descarga es de unos 149 MB."
+
+[hu-hu]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "A QuestDB idősor-adatbázis a TerraMaster NAS-on, webkonzollal és REST API-val SQL-lekérdezésekhez és adatbetöltéshez egyetlen konténerben. A hivatalos QuestDB konténerképből csomagolva (Apache-2.0); a táblák és a konfiguráció a TOS adatmappában tárolódnak. Csak a webkonzol portja van közzétéve: a PostgreSQL vezetékprotokoll és az InfluxDB sorprotokoll TCP-felületei le vannak tiltva. Alapértelmezés szerint nincs bejelentkezés, és a kapcsolat titkosítatlan HTTP, így bárki, aki eléri a portot, lekérdezhet, beszúrhat és törölhet adatokat; a HTTP-alaphitelesítést az adatmappa conf/server.conf fájljában az http.user és http.password beállításával és újraindítással kapcsolhatja be. Csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 149 MB."
+
+[pl-pl]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB to baza danych szeregów czasowych dla Twojego NAS TerraMaster, z konsolą webową i API REST do zapytań SQL i wprowadzania danych w jednym kontenerze. Spakowane z oficjalnego obrazu kontenera QuestDB (Apache-2.0); tabele i konfiguracja są przechowywane w folderze danych TOS. Publikowany jest tylko port konsoli webowej: interfejsy TCP protokołu PostgreSQL i protokołu liniowego InfluxDB są wyłączone. Domyślnie nie ma logowania, a połączenie to zwykły HTTP, więc każdy, kto może dotrzeć do portu, może odpytywać, wstawiać i usuwać dane; możesz włączyć podstawowe uwierzytelnianie HTTP, ustawiając http.user i http.password w conf/server.conf w folderze danych i restartując. Tylko zaufana sieć LAN, nigdy nie wystawiaj na Internet. Pierwsze pobranie to około 149 MB."
+
+[tr-tr]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB, TerraMaster NAS'ınız için bir zaman serisi veritabanıdır; tek bir kapsayıcıda SQL sorguları ve veri alımı için web konsolu ve REST API sunar. Resmi QuestDB kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0); tablolar ve yapılandırma TOS veri klasöründe saklanır. Yalnızca web konsolu bağlantı noktası yayınlanır: PostgreSQL kablo protokolü ve InfluxDB satır protokolü TCP arayüzleri devre dışıdır. Varsayılan olarak oturum açma yoktur ve bağlantı düz HTTP'dir, bu nedenle bağlantı noktasına ulaşabilen herkes veri sorgulayabilir, ekleyebilir ve silebilir; veri klasöründeki conf/server.conf içinde http.user ve http.password ayarlayıp yeniden başlatarak HTTP temel kimlik doğrulamasını etkinleştirebilirsiniz. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 149 MB'dir."
+
+[ru-ru]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB — это база данных временных рядов для вашего TerraMaster NAS, с веб-консолью и REST API для SQL-запросов и загрузки данных в одном контейнере. Упаковано из официального образа контейнера QuestDB (Apache-2.0); таблицы и конфигурация хранятся в папке данных TOS. Публикуется только порт веб-консоли: TCP-интерфейсы протокола PostgreSQL и линейного протокола InfluxDB отключены. По умолчанию входа нет, а соединение — обычный HTTP, поэтому любой, кто может достичь порта, может запрашивать, вставлять и удалять данные; вы можете включить базовую HTTP-аутентификацию, задав http.user и http.password в conf/server.conf в папке данных и перезапустив. Только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка — около 149 МБ."
+
+[pt-pt]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "O QuestDB é uma base de dados de séries temporais para o seu NAS TerraMaster, com consola web e API REST para consultas SQL e ingestão de dados num único contentor. Empacotado a partir da imagem de contentor oficial do QuestDB (Apache-2.0); as tabelas e a configuração são guardadas na pasta de dados do TOS. Apenas a porta da consola web é publicada: as interfaces TCP do protocolo PostgreSQL e do protocolo de linha InfluxDB estão desativadas. Por predefinição não há início de sessão e a ligação é HTTP simples, pelo que qualquer pessoa que consiga alcançar a porta pode consultar, inserir e eliminar dados; pode ativar a autenticação HTTP básica definindo http.user e http.password em conf/server.conf na pasta de dados e reiniciando. Apenas LAN de confiança, nunca o exponha à Internet. O primeiro download é de cerca de 149 MB."
+
+[cs-cz]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB je databáze časových řad pro váš NAS TerraMaster, s webovou konzolí a REST API pro SQL dotazy a příjem dat v jednom kontejneru. Zabaleno z oficiálního kontejnerového obrazu QuestDB (Apache-2.0); tabulky a konfigurace jsou uloženy ve složce dat TOS. Publikuje se pouze port webové konzole: TCP rozhraní protokolu PostgreSQL a řádkového protokolu InfluxDB jsou deaktivována. Ve výchozím nastavení není žádné přihlášení a připojení je prosté HTTP, takže kdokoli, kdo dosáhne na port, může dotazovat, vkládat a mazat data; základní ověřování HTTP můžete zapnout nastavením http.user a http.password v conf/server.conf ve složce dat a restartováním. Pouze důvěryhodná LAN, nikdy nevystavujte internetu. První stažení má asi 149 MB."
+
+[da-dk]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB er en tidsseriedatabase til din TerraMaster NAS, med webkonsol og REST API til SQL-forespørgsler og dataindtagelse i én container. Pakket fra det officielle QuestDB-containerimage (Apache-2.0); tabeller og konfiguration gemmes i TOS-data-mappen. Kun webkonsollens port offentliggøres: TCP-grænsefladerne til PostgreSQL-protokollen og InfluxDB-linjeprotokollen er deaktiveret. Der er som standard ingen login, og forbindelsen er almindelig HTTP, så enhver, der kan nå porten, kan forespørge, indsætte og slette data; du kan aktivere HTTP-basisgodkendelse ved at sætte http.user og http.password i conf/server.conf i datamappen og genstarte. Kun pålideligt LAN, udsæt den aldrig for internettet. Den første download er ca. 149 MB."
+
+[nl-nl]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB is een tijdreeksdatabase voor uw TerraMaster NAS, met webconsole en REST API voor SQL-query's en gegevensinname in één container. Verpakt vanuit de officiële QuestDB-containerimage (Apache-2.0); tabellen en configuratie worden opgeslagen in de TOS-gegevensmap. Alleen de poort van de webconsole wordt gepubliceerd: de TCP-interfaces van het PostgreSQL-protocol en het InfluxDB-lijnprotocol zijn uitgeschakeld. Standaard is er geen aanmelding en is de verbinding gewone HTTP, dus iedereen die de poort kan bereiken, kan gegevens opvragen, invoegen en verwijderen; u kunt HTTP-basisverificatie inschakelen door http.user en http.password in te stellen in conf/server.conf in de gegevensmap en opnieuw te starten. Alleen vertrouwd LAN, stel het nooit bloot aan internet. De eerste download is ongeveer 149 MB."
+
+[nb-no]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB er en tidsseriedatabase for TerraMaster NAS-en din, med webkonsoll og REST API for SQL-spørringer og datainntak i én container. Pakket fra det offisielle QuestDB-containerbildet (Apache-2.0); tabeller og konfigurasjon lagres i TOS-datamappen. Bare webkonsollens port publiseres: TCP-grensesnittene for PostgreSQL-protokollen og InfluxDB-linjeprotokollen er deaktivert. Det er som standard ingen innlogging, og tilkoblingen er vanlig HTTP, så alle som kan nå porten, kan spørre, sette inn og slette data; du kan aktivere HTTP-basisautentisering ved å sette http.user og http.password i conf/server.conf i datamappen og starte på nytt. Bare pålitelig LAN, aldri eksponer den for internett. Første nedlasting er ca. 149 MB."
+
+[sv-se]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB är en tidsseriedatabas för din TerraMaster NAS, med webbkonsol och REST API för SQL-frågor och datainmatning i en enda container. Paketerad från den officiella QuestDB-containerbilden (Apache-2.0); tabeller och konfiguration lagras i TOS-datamappen. Endast webbkonsolens port publiceras: TCP-gränssnitten för PostgreSQL-protokollet och InfluxDB-linjeprotokollet är inaktiverade. Som standard finns ingen inloggning och anslutningen är vanlig HTTP, så alla som kan nå porten kan fråga, infoga och radera data; du kan aktivera HTTP-basautentisering genom att ange http.user och http.password i conf/server.conf i datamappen och starta om. Endast betrott LAN, exponera den aldrig mot internet. Den första nedladdningen är cirka 149 MB."
+
+[el-gr]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "Το QuestDB είναι μια βάση δεδομένων χρονοσειρών για το TerraMaster NAS σας, με κονσόλα web και REST API για ερωτήματα SQL και εισαγωγή δεδομένων σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ QuestDB (Apache-2.0)· οι πίνακες και η διαμόρφωση αποθηκεύονται στον φάκελο δεδομένων TOS. Δημοσιεύεται μόνο η θύρα της κονσόλας web: οι διεπαφές TCP του πρωτοκόλλου PostgreSQL και του πρωτοκόλλου γραμμής InfluxDB είναι απενεργοποιημένες. Από προεπιλογή δεν υπάρχει σύνδεση και η σύνδεση είναι απλό HTTP, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να ερωτά, να εισάγει και να διαγράφει δεδομένα· μπορείτε να ενεργοποιήσετε τον βασικό έλεγχο ταυτότητας HTTP ορίζοντας http.user και http.password στο conf/server.conf στον φάκελο δεδομένων και επανεκκινώντας. Μόνο αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Η πρώτη λήψη είναι περίπου 149 MB."
+
+[ro-ro]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB este o bază de date pentru serii temporale pentru NAS-ul dvs. TerraMaster, cu consolă web și API REST pentru interogări SQL și ingestie de date într-un singur container. Ambalat din imaginea oficială de container QuestDB (Apache-2.0); tabelele și configurația sunt stocate în folderul de date TOS. Este publicat doar portul consolei web: interfețele TCP ale protocolului PostgreSQL și ale protocolului de linie InfluxDB sunt dezactivate. Implicit nu există autentificare, iar conexiunea este HTTP simplu, astfel încât oricine poate ajunge la port poate interoga, insera și șterge date; puteți activa autentificarea HTTP de bază setând http.user și http.password în conf/server.conf din folderul de date și repornind. Doar LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare este de aproximativ 149 MB."
+
+[th-th]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB คือฐานข้อมูลอนุกรมเวลาสำหรับ TerraMaster NAS ของคุณ พร้อมเว็บคอนโซลและ REST API สำหรับคำสั่ง SQL และการนำเข้าข้อมูลในคอนเทนเนอร์เดียว แพ็กเกจจากอิมเมจคอนเทนเนอร์ QuestDB อย่างเป็นทางการ (Apache-2.0) ตารางและการตั้งค่าจะถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS เผยแพร่เฉพาะพอร์ตของเว็บคอนโซลเท่านั้น อินเทอร์เฟซ TCP ของโปรโตคอล PostgreSQL และโปรโตคอลบรรทัด InfluxDB ถูกปิดใช้งาน โดยค่าเริ่มต้นไม่มีการเข้าสู่ระบบและการเชื่อมต่อเป็น HTTP ธรรมดา ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถสอบถาม แทรก และลบข้อมูลได้ คุณสามารถเปิดใช้งานการยืนยันตัวตนพื้นฐาน HTTP โดยตั้งค่า http.user และ http.password ใน conf/server.conf ในโฟลเดอร์ข้อมูลแล้วรีสตาร์ท ใช้เฉพาะ LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยสู่อินเทอร์เน็ต การดาวน์โหลดครั้งแรกประมาณ 149 MB"
+
+[vi-vn]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB là cơ sở dữ liệu chuỗi thời gian cho NAS TerraMaster của bạn, với bảng điều khiển web và API REST cho truy vấn SQL và nhập dữ liệu trong một vùng chứa duy nhất. Được đóng gói từ hình ảnh vùng chứa QuestDB chính thức (Apache-2.0); các bảng và cấu hình được lưu trong thư mục dữ liệu TOS. Chỉ cổng bảng điều khiển web được công bố: các giao diện TCP của giao thức PostgreSQL và giao thức dòng InfluxDB bị tắt. Theo mặc định không có đăng nhập và kết nối là HTTP thuần, vì vậy bất kỳ ai có thể truy cập cổng đều có thể truy vấn, chèn và xóa dữ liệu; bạn có thể bật xác thực cơ bản HTTP bằng cách đặt http.user và http.password trong conf/server.conf trong thư mục dữ liệu rồi khởi động lại. Chỉ dùng trong LAN tin cậy, không bao giờ phơi bày ra internet. Lần tải xuống đầu tiên khoảng 149 MB."
+
+[id-id]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB adalah basis data deret waktu untuk NAS TerraMaster Anda, dengan konsol web dan API REST untuk kueri SQL dan penyerapan data dalam satu kontainer. Dikemas dari image kontainer resmi QuestDB (Apache-2.0); tabel dan konfigurasi disimpan di folder data TOS. Hanya port konsol web yang diterbitkan: antarmuka TCP protokol PostgreSQL dan protokol baris InfluxDB dinonaktifkan. Secara bawaan tidak ada login dan koneksinya HTTP biasa, sehingga siapa pun yang dapat menjangkau port dapat mengkueri, menyisipkan, dan menghapus data; Anda dapat mengaktifkan autentikasi dasar HTTP dengan mengatur http.user dan http.password di conf/server.conf di folder data lalu memulai ulang. Hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 149 MB."
+
+[ar-sa]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB هي قاعدة بيانات سلاسل زمنية لجهاز TerraMaster NAS الخاص بك، مع وحدة تحكم ويب وواجهة REST API لاستعلامات SQL وإدخال البيانات في حاوية واحدة. مُعبأة من صورة حاوية QuestDB الرسمية (Apache-2.0)؛ تُحفظ الجداول والإعدادات في مجلد بيانات TOS. يُنشر منفذ وحدة تحكم الويب فقط: واجهتا TCP لبروتوكول PostgreSQL وبروتوكول خط InfluxDB معطلتان. لا يوجد تسجيل دخول افتراضيًا والاتصال HTTP عادي، لذا يمكن لأي شخص يصل إلى المنفذ الاستعلام عن البيانات وإدراجها وحذفها؛ يمكنك تفعيل مصادقة HTTP الأساسية بتعيين http.user وhttp.password في conf/server.conf داخل مجلد البيانات وإعادة التشغيل. شبكة محلية موثوقة فقط، لا تعرضه للإنترنت أبدًا. التنزيل الأول حوالي 149 MB."
+
+[he-il]
+name = "QuestDB"
+auth = "__PUBLISHER__"
+descript = "QuestDB הוא מסד נתוני סדרות זמן עבור TerraMaster NAS שלך, עם מסוף אינטרנט ו-REST API לשאילתות SQL ולקליטת נתונים בקונטיינר אחד. ארוז מתמונת הקונטיינר הרשמית של QuestDB (Apache-2.0); הטבלאות והתצורה נשמרים בתיקיית הנתונים של TOS. רק יציאת מסוף האינטרנט מתפרסמת: ממשקי ה-TCP של פרוטוקול PostgreSQL ופרוטוקול השורה של InfluxDB מושבתים. כברירת מחדל אין התחברות והחיבור הוא HTTP רגיל, כך שכל מי שיכול להגיע ליציאה יכול לשאול, להוסיף ולמחוק נתונים; ניתן להפעיל אימות HTTP בסיסי על ידי הגדרת http.user ו-http.password ב-conf/server.conf בתיקיית הנתונים והפעלה מחדש. רשת מקומית מהימנה בלבד, לעולם אל תחשוף אותו לאינטרנט. ההורדה הראשונה היא כ-149 MB."
