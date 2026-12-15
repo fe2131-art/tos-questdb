@@ -8,19 +8,25 @@ services:
     image: questdb/questdb:10.2.0
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image entrypoint chowns
+    # the data directory to the questdb user (uid 10001)
+    # and drops with gosu, but only when run as root;
+    # made explicit here. The TOS installer chowns the
+    # data folder to this user.
+    user: "questdb"
+    # /var/lib/questdb is the image's data directory
+    # (its WorkingDir; the entrypoint starts the
+    # server with -d /var/lib/questdb). Tables and
+    # the conf/server.conf configuration live here,
+    # so mounting the TOS data folder keeps them
+    # across restarts and upgrades. An empty data
+    # folder is safe: QuestDB creates its conf and
+    # db directories on first start (verified live).
+    # The entrypoint chowns the data directory to
+    # the image's questdb user (uid 10001) and drops
+    # privileges with gosu when run as root; the
+    # user is now explicit (see the V1 note above).
     volumes:
-      # /var/lib/questdb is the image's data directory
-      # (its WorkingDir; the entrypoint starts the
-      # server with -d /var/lib/questdb). Tables and
-      # the conf/server.conf configuration live here,
-      # so mounting the TOS data folder keeps them
-      # across restarts and upgrades. An empty data
-      # folder is safe: QuestDB creates its conf and
-      # db directories on first start (verified live).
-      # The entrypoint chowns the data directory to
-      # the image's questdb user (uid 10001) and drops
-      # privileges with gosu, so no user: override is
-      # needed or wanted here.
       - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/questdb
     # Web console / REST API port only (9000 inside
     # the container): the web console, the /exec SQL
@@ -43,6 +49,16 @@ services:
       # nor 9009 listens with these set.
       - QDB_PG_ENABLED=false
       - QDB_LINE_TCP_ENABLED=false
+      # Disable usage telemetry (V1 rectification
+      # 2026-12-15): telemetry.enabled defaults to true
+      # and the Web Console sends usage data to
+      # QuestDB. QDB_TELEMETRY_ENABLED=false is the
+      # documented switch (Telemetry docs page). Note:
+      # even with telemetry off, opening the console
+      # still makes the browser fetch news / check
+      # versions from QuestDB servers (disclosed in
+      # the api_disclosure).
+      - QDB_TELEMETRY_ENABLED=false
     # No credential is packaged and no login is
     # configured: QuestDB ships with HTTP basic
     # authentication off unless http.user /
